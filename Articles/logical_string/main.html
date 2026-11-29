@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Implication is a Piece of String</title>
+	</head>
+	<body style="max-width:40em; margin: auto">
+		<a href="../../index.html">Otis Laundon's Blog</a>
+		<br>
+
+        <h1>Implication is a Piece of String</h1>
+
+		<p>
+            This is a short article about a small observation. For logical statements P and Q, the statement P implies Q (written P => Q) has a truth table as follows:
+		</p>
+
+    <table border="1" align="center">
+        <tr>
+            <th>P</th> <th>Q</th> <th>P => Q</th>
+        </tr>
+        <tr>
+            <td>T</td> <td>T</td> <td>T</td>
+        </tr>
+        <tr>
+            <td>T</td> <td>F</td> <td>F</td>
+        </tr>
+        <tr>
+            <td>F</td> <td>T</td> <td>T</td>
+        </tr>
+        <tr>
+            <td>F</td> <td>F</td> <td>T</td>
+        </tr>
+    </table> 
+    <br>
+
+    <p>This same information can be captured in how a piece of string tying two objects together restricts their movement. They can both move left, or both move right, or they can move towards each other, but the piece of string prevents them from moving away from each other. See the diagram below:</p>
+
+    <img style="width:24em; margin:auto; display: block" src="blocks-constrained.png" alt="diagram showing 4 pairs of blocks with string attaching blocks in each pair to each other. Arrows indicate which directions the blocks can move.">
+
+    <br>
+
+    <p> The allowed motions of the blocks, when constrained by this string, are exactly those described by the truth table of implication (treating motion left as true and motion right as false).  </p>
+
+    <p>A similar thing happens when the blocks (no longer tied together with a string) are sat adjacent to each other, where they are free to move together left or right, or to move away from each other, though not towards each other. See the diagram below:</p>
+
+    <img style="width:24em; margin:auto; display: block" src="blocks-adjacent.png" alt="diagram showing 4 pairs of adjacent blocks. Arrows indicate which directions the blocks can move.">
+
+    <br>
+
+    <p>Though this time the direction of the implication is flipped, giving the truth table of Q => P.</p>
+
+    <p>Combine our two physical analogies for implication to get that if P => Q and Q => P, then this corresponds to us tying the blocks together with an extremely short string, and putting them right next to each other, so that they can only move in the same direction, either both left, or both right, which is what we would expect from an if and only if relationship, forcing P and Q to have the same truth value.</p>
+
+	<i>Page created - 29 November 2026</i>
+    <br>
+	<i>Author - Otis Laundon</i>
+
+	</body>
+</html>
