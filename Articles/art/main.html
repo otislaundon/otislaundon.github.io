@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="../../style.css">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otis Laundon's Blog</title>
+	<style>
+		.tooltip{
+			position: relative;
+			display: inline-block;
+		}
+		.tooltiptext{
+			width:100%;
+			height:100%;
+			position:absolute;
+			left:0;
+			top:0;
+			z-index:1;
+			visibility: hidden;
+		}
+		.tooltip:hover{
+		}
+		.tooltip:hover .tooltiptext {
+  			visibility: visible;
+		}
+		.hoverimg{
+			max-height:280px;
+			max-width:100%;
+		}
+		mark{
+			background-color: #000000ff;
+			color: white;
+			padding-inline:6px;
+			box-decoration-break: clone;
+		}
+	</style>
+
+</head>
+<body>
+    <header>
+        <h1 class="main-title"> <a class="main-title" href="../../index.html">Otis Laundon's Blog</a></h1>
+    </header>
+    <div class="page-container">
+        <div class="article-content-wide">
+            <h1>Art</h1>
+			<h2>Paintings</h2>
+
+			<a class="tooltip" target="_blank" href="res/landscape_with_birds-web.jpg">
+				<img src="res/landscape_with_birds-web-small.jpg" class="hoverimg">
+				<span class="tooltiptext"><mark>2026 - Landscape with Birds - Gouache on cardboard</mark></span>
+			</a>
+
+			<a class="tooltip" target="_blank" href="res/mirror_selfie-web.jpg">
+				<img src="res/mirror_selfie-web.jpg" class="hoverimg">
+				<span class="tooltiptext"><mark>2026 - Mirror Selfie - Gouache on cardboard</mark></span>
+			</a>
+        </div>
+    </div>
+    <footer>
+        CONTACT: otislaundon curlyatsymbol gmail dot com
+    </footer>
+</body>
+</html>
