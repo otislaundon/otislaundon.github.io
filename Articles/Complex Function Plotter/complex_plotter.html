@@ -112,17 +112,29 @@ The "domain plane" has basis <i>{(cos(a), sin(a))<sup>T</sup>, (cos(b), sin(b))<
 In order to plot a point on the graph of we can move from the origin to the point <i>z</i> in our "domain plane", 
 and from there move to the point <i>g(z)</i> in our "range plane". This process is repeated for all the points in a subset of our domain.
 
+<h2>Future Work</h2>
+<p> This page is not the most user-friendly, and mostly is only usable if you already know what is going on. In future I intend to do several things to change this.</p>
+<ul>
+	<li> Improve function parsing, allowing for LaTeX-like syntax and error messages when function is invalid.
+	<li> Change projection from R^4 to R^2. Options will be (x,y,z,w) |-> (x,y) precomposed with a rotation in R^4, or using 4-point perspective through barycentric coordinates.
+	<li> General cleanup of the UI.
+	<li> Computing level sets of modulus and argument to get a more natural mesh in the domain.
+</ul>
+	<br>
+
 <footer>
-	  <p>Made by Otis Laundon. Email me at <a href="mailto:sepee67@gmail.com">sepee67@gmail.com</a> with questions/suggestions!</p>
-	  <a href="https://github.com/sepee/sepee.github.io/"> Source code</a>
-	<footer> 
+	<p>Page Created : 17 Nov 2024 </p>
+	<p>Made by Otis Laundon. Email me at with questions/suggestions!</p>
+	<p>Contact : My email address is my first then last name followed by an at sign and then gmail dot com.</p>
+
+	<a href="https://github.com/sepee/sepee.github.io/"> Source code</a>
+<footer> 
 	
 </body>
 
 <!-- > SHADERS <!-->
 
 <script id="func-eval-vertex-shader" type="notjs">
-
   // an attribute will receive data from a buffer
   attribute vec4 a_position;
   uniform mat4 u_dom_mat;
